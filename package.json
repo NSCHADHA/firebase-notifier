@@ -1,0 +1,12 @@
+{
+  "name": "firebase-ntfy-notifier",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.11.0",
+    "axios": "^1.6.0"
+  }
+}
